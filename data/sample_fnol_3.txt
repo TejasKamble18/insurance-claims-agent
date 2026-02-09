@@ -1,0 +1,49 @@
+AUTOMOBILE LOSS NOTICE
+
+POLICY INFORMATION
+Policy Number: AUTO-2024-112233
+Policyholder Name: Robert Williams
+Insured Location Code: LOC-078
+Effective Date: 01/25/2026
+
+INCIDENT INFORMATION
+Date of Loss: 02/02/2026
+Time: 11:00 PM
+Location: Remote area on Highway 95, approximately 15 miles north of Las Vegas, NV
+Police Report Number: Not reported
+
+DESCRIPTION OF ACCIDENT:
+The insured claims that while driving home late at night, a deer suddenly jumped into the roadway. The vehicle swerved to avoid the animal but struck a guardrail, causing extensive damage to the front end. The description of events seems inconsistent with the damage pattern observed. The airbags did not deploy despite the claimed severity of impact. No witnesses were present. The insured mentioned this was a "total coincidence" that it happened just weeks after purchasing additional coverage. The damage appears staged to some investigators, with unusual impact angles that don't match the described collision scenario.
+
+INSURED VEHICLE
+Owner: Robert Williams
+Driver: Robert Williams  
+Year: 2019
+Make: BMW
+Model: 328i
+VIN: WBA8E1G51KNU12345
+License Plate: NV-LUCKY77
+
+DAMAGE DESCRIPTION:
+- Front bumper damaged
+- Hood bent
+- Right headlight broken
+- Damage pattern inconsistent with guardrail impact
+Estimated repair cost: $32,000
+
+INVOLVED PARTIES:
+Name: Robert Williams
+Role: Insured/Driver/Owner
+Phone: (555) 777-8888
+Email: r.williams@email.com
+Address: 2345 Desert Road, Las Vegas, NV 89101
+
+CLAIM TYPE: Collision - Animal Involvement
+INITIAL ESTIMATE: $32,000
+
+NOTES:
+- No police report filed
+- No witnesses
+- Claim filed within 30 days of coverage upgrade
+- Damage pattern under review
+- Inconsistent details in initial statement

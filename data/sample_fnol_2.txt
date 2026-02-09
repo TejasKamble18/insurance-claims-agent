@@ -1,0 +1,68 @@
+AUTOMOBILE LOSS NOTICE
+
+POLICY INFORMATION
+Policy Number: AUTO-2024-445566
+Policyholder Name: Michael Chen
+Insured Location Code: LOC-045
+Effective Date: 06/10/2023
+
+INCIDENT INFORMATION
+Date of Loss: 02/01/2026
+Time: 8:15 AM
+Location: Intersection of 5th Avenue and Broadway, New York, NY 10001
+Police Report Number: NYPD-2026-02341
+
+DESCRIPTION OF ACCIDENT:
+The insured was driving eastbound on Broadway when a vehicle ran a red light traveling northbound on 5th Avenue, causing a T-bone collision. The impact occurred on the driver's side of the insured vehicle. The insured driver sustained injuries to the neck and left shoulder. Two passengers in the insured vehicle also reported minor injuries. Emergency services were called, and all injured parties were transported to St. Vincent's Hospital for evaluation and treatment.
+
+INSURED VEHICLE
+Owner: Michael Chen
+Driver: Michael Chen
+Year: 2021
+Make: Tesla
+Model: Model 3
+VIN: 5YJ3E1EA8KF234567
+License Plate: NY-9876XYZ
+
+DAMAGE DESCRIPTION:
+- Driver's side door severely damaged, requires replacement
+- B-pillar structural damage
+- Side airbags deployed
+- Driver's side mirror destroyed
+Estimated repair cost: $18,500
+
+OTHER VEHICLE INVOLVED
+Driver: James Rodriguez
+Owner: James Rodriguez
+Year: 2020
+Make: Ford
+Model: F-150
+VIN: 1FTEW1EP5LFA12345
+License Plate: NY-4567ABC
+Insurance: State Farm, Policy #: SF-789456123
+
+INJURED PARTIES:
+1. Michael Chen (Driver) - Neck injury, shoulder injury
+2. Emily Chen (Passenger) - Minor whiplash
+3. David Wong (Passenger) - Minor cuts from broken glass
+
+INVOLVED PARTIES:
+Name: Michael Chen
+Role: Insured/Driver/Owner
+Phone: (555) 987-6543
+Email: m.chen@email.com
+Address: 456 Park Avenue, New York, NY 10022
+
+Name: James Rodriguez  
+Role: Third Party Driver
+Phone: (555) 234-5678
+Address: 123 Queens Blvd, Queens, NY 11375
+
+WITNESSES:
+Name: Patricia Martinez
+Phone: (555) 345-6789
+Statement: Witnessed the accident, confirmed the other vehicle ran a red light
+
+CLAIM TYPE: Bodily Injury - Collision
+INITIAL ESTIMATE: $18,500 (vehicle damage only, medical expenses being assessed)
+MEDICAL TREATMENT: Emergency room visit, ongoing evaluation required

@@ -1,0 +1,39 @@
+AUTOMOBILE LOSS NOTICE
+
+POLICY INFORMATION
+Policy Number: AUTO-2024-987654
+Policyholder Name: Sarah Johnson
+Insured Location Code: LOC-001
+Effective Date: 01/15/2024
+
+INCIDENT INFORMATION
+Date of Loss: 01/20/2026
+Time: 2:30 PM
+Location: 1234 Main Street, Los Angeles, CA 90001
+Police Report Number: LAPD-2026-00456
+
+DESCRIPTION OF ACCIDENT:
+While backing out of a parking space at a shopping mall, the insured vehicle made contact with a concrete pillar. The rear bumper sustained minor damage including scratches and a small dent. No other vehicles or persons were involved in the incident. Weather conditions were clear at the time of the accident.
+
+INSURED VEHICLE
+Owner: Sarah Johnson
+Driver: Sarah Johnson
+Year: 2022
+Make: Honda
+Model: Civic
+VIN: 1HGBH41JXMN109186
+License Plate: 7ABC123 (CA)
+
+DAMAGE DESCRIPTION:
+Rear bumper damage - scratches and dent on right side
+Estimated repair cost: $1,850
+
+INVOLVED PARTIES:
+Name: Sarah Johnson
+Role: Insured/Driver/Owner
+Phone: (555) 123-4567
+Email: sarah.johnson@email.com
+Address: 789 Oak Avenue, Los Angeles, CA 90001
+
+CLAIM TYPE: Property Damage - Collision
+INITIAL ESTIMATE: $1,850

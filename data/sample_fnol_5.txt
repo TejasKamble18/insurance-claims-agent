@@ -1,0 +1,69 @@
+AUTOMOBILE LOSS NOTICE
+
+POLICY INFORMATION
+Policy Number: AUTO-2024-778899
+Policyholder Name: Elizabeth Thompson
+Insured Location Code: LOC-123
+Effective Date: 08/15/2024
+
+INCIDENT INFORMATION
+Date of Loss: 02/03/2026
+Time: 3:45 PM
+Location: 8900 Sunset Boulevard, West Hollywood, CA 90069
+Police Report Number: LAPD-2026-03456
+
+DESCRIPTION OF ACCIDENT:
+Multi-vehicle collision on Sunset Boulevard during heavy traffic. The insured vehicle was stopped at a red light when it was rear-ended by a delivery truck. The impact pushed the insured vehicle into the car in front, creating a chain reaction involving five total vehicles. All drivers exchanged information at the scene. No serious injuries reported, though several drivers sought medical evaluation as a precaution. Traffic was backed up for approximately 45 minutes while police documented the scene.
+
+INSURED VEHICLE
+Owner: Elizabeth Thompson
+Driver: Elizabeth Thompson
+Year: 2024
+Make: Mercedes-Benz
+Model: E-Class
+VIN: WDDZF4KB5PA123456
+License Plate: CA-LUXURY1
+
+DAMAGE DESCRIPTION:
+- Rear bumper destroyed, requires complete replacement
+- Trunk lid damaged, won't close properly
+- Rear lights broken (both sides)
+- Rear suspension damage detected
+- Front bumper also damaged from secondary impact
+- Possible frame damage requiring detailed inspection
+Estimated repair cost: $28,750
+
+OTHER VEHICLES INVOLVED:
+1. Vehicle ahead: 2023 Audi A4
+   Driver: Mark Davidson
+   Damage: Minor rear bumper scratches
+
+2. Truck that caused collision: 2019 Ford Transit (Commercial)
+   Driver: Carlos Mendez
+   Company: Fast Delivery Services
+   Insurance: Commercial policy #CD-445566
+
+INVOLVED PARTIES:
+Name: Elizabeth Thompson
+Role: Insured/Driver/Owner
+Phone: (555) 234-8899
+Email: e.thompson@email.com
+Address: 15700 Mulholland Drive, Los Angeles, CA 90077
+
+Name: Carlos Mendez
+Role: At-fault driver
+Phone: (555) 876-5432
+Company: Fast Delivery Services
+
+Name: Mark Davidson
+Role: Third party (vehicle ahead)
+Phone: (555) 567-1234
+
+WITNESSES:
+Name: Susan Lee
+Phone: (555) 333-7777
+Statement: Clearly saw delivery truck fail to stop in time
+
+CLAIM TYPE: Property Damage - Multi-Vehicle Collision
+INITIAL ESTIMATE: $28,750
+ATTACHMENTS: Police report, scene photos, witness statements requested
